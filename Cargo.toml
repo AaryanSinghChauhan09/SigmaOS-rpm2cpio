@@ -1,24 +1,31 @@
 [package]
-name = "sigmaos_rpm2cpio"
+name = "sigmaos-rpm2cpio"
 version = "0.1.0"
 edition = "2021"
 rust-version = "1.75"
 authors = ["SigmaOS Contributors"]
-description = "SigmaOS component: SigmaOS-rpm2cpio"
+description = "rpm2cpio(1)-compatible RPM-to-cpio extractor"
 repository = "https://github.com/AaryanSinghChauhan09/SigmaOS-rpm2cpio"
 license = "GPL-3.0-or-later"
-keywords = ["sigmaos", "os", "systems"]
+keywords = ["sigmaos", "os", "systems", "rpm2cpio", "rpm", "cpio"]
 categories = ["os"]
 publish = false
 
 [lib]
-name = "sigmaos_rpm2cpio_lib"
+name = "sigmaos_rpm2cpio"
 path = "src/lib.rs"
 crate-type = ["rlib"]
 
+[[bin]]
+name = "rpm2cpio"
+path = "src/main.rs"
+
 [dependencies]
 thiserror = "1.0"
-log = "0.4"
+flate2 = "1"
+xz2 = "0.1"
+bzip2 = "0.4"
+zstd = "0.13"
 
 [dev-dependencies]
 pretty_assertions = "1.4"

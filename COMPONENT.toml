@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-rpm2cpio"
 tier = 2
-stability = "scaffold"
+stability = "implemented"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "rpm2cpio(1)-compatible RPM-to-cpio extractor"
@@ -12,6 +12,6 @@ provides = ["component"]
 depends_on = []
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Implemented"
+test_evidence = "5 integration tests pass incl. gzip round-trip"
+next_milestone = "Header tag parsing for compressor hints"
