@@ -20,12 +20,6 @@ cargo fmt --check
 
 ## Component notes
 
-- pkg-config-compatible `.pc` parser/resolver: `Name:`/`Version:` fields,
-  `key=value` variables, `${var}`/`${pcfiledir}` expansion, `Requires` /
-  `Requires.private` recursion (comma and whitespace separated, version
-  constraints `= != < <= > >=`), `--cflags/--libs/--static/--modversion/
-  --exists/--variable/--atleast-version/--exact-version/--print-requires`.
-- Search path: `PKG_CONFIG_PATH`, `PKG_CONFIG_LIBDIR`, then compiled-in
-  defaults; `*`/`?` glob expansion in path components.
-- System default dirs (`/usr/include`, `/usr/lib`, ...) filtered from
-  output like upstream pkg-config.
+- rpm2cpio(1)-compatible RPM extractor: parses the RPM container —
+  96-byte lead, signature header, main header — then emits the
+  (de)compressed cpio payload to stdout like upstream.
