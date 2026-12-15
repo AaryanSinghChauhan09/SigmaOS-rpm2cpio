@@ -13,7 +13,7 @@ fn build_rpm(payload: &[u8]) -> Vec<u8> {
     rpm[0..4].copy_from_slice(b"\xed\xab\xee\xdb"); // lead magic
     rpm[4] = 4; // major
     rpm[5] = 15; // minor
-    // signature header: magic + nindex=0 + hsize=0
+                 // signature header: magic + nindex=0 + hsize=0
     let mut hdr = Vec::new();
     hdr.extend_from_slice(b"\x8e\xad\xe8");
     hdr.push(1); // version
@@ -50,7 +50,10 @@ fn detects_compression() {
 
 #[test]
 fn rejects_non_rpm() {
-    assert!(matches!(payload_offset(b"not an rpm"), Err(ComponentError::Malformed(_))));
+    assert!(matches!(
+        payload_offset(b"not an rpm"),
+        Err(ComponentError::Malformed(_))
+    ));
 }
 
 #[test]
