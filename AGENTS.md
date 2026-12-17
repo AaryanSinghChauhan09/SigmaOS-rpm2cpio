@@ -23,3 +23,7 @@ cargo fmt --check
 - rpm2cpio(1)-compatible RPM extractor: parses the RPM container —
   96-byte lead, signature header, main header — then emits the
   (de)compressed cpio payload to stdout like upstream.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-rpm2cpio-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
