@@ -1,6 +1,6 @@
 ---
 name: sigmaos-rpm2cpio-maintenance
-description: Maintain SigmaOS-rpm2cpio (system): rpm2cpio(1)-compatible RPM-to-cpio extractor
+description: "Maintain SigmaOS-rpm2cpio (system): rpm2cpio(1)-compatible RPM-to-cpio extractor"
 ---
 
 # SigmaOS-rpm2cpio Maintenance & Parity Skill
