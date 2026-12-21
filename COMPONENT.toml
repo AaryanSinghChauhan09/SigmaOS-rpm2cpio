@@ -8,7 +8,7 @@ description = "rpm2cpio(1)-compatible RPM-to-cpio extractor"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["rpm2cpio", "sigmaos-rpm2cpio"]
 depends_on = []
 
 [maturity]
