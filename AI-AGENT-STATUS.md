@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-rpm2cpio
 - **Description:** rpm2cpio(1)-compatible RPM-to-cpio extractor
-- **Implementation:** Rust crate — 2 source file(s), ~211 LOC
+- **Implementation:** Rust — 3 source file(s), ~276 LOC + 1 shell script(s), ~8 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
 - **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
