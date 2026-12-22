@@ -6,7 +6,7 @@ rpm2cpio(1)-compatible RPM-to-cpio extractor
 - **Engine:** SigmaOS-rpm2cpio
 - **Tier:** 2
 - **Language:** Rust
-- **Provides:** component
+- **Provides:** `rpm2cpio`, `sigmaos-rpm2cpio`
 
 Part of the [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS)
 multi-repository component ecosystem.
