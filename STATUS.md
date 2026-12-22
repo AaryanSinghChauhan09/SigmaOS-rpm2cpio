@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  component
+- Provides:  `rpm2cpio`, `sigmaos-rpm2cpio`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
