@@ -6,7 +6,7 @@ rpm2cpio(1)-compatible RPM-to-cpio extractor
 
 SigmaOS-rpm2cpio is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** implemented
 
-**Provides:** `component`
+**Provides:** `rpm2cpio`, `sigmaos-rpm2cpio`
 
 **Depends on:** (none)
 
