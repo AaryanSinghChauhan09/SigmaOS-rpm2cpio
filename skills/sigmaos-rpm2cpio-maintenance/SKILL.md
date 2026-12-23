@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-rpm2cpio` code, tests, manifests, or 
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "rpm2cpio", "sigmaos-rpm2cpio" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
