@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-rpm2cpio"
 tier = 2
-stability = "implemented"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "rpm2cpio(1)-compatible RPM-to-cpio extractor"
